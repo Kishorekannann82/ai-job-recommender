@@ -1,0 +1,14 @@
+streamlit
+ddgs
+requests
+beautifulsoup4
+pandas
+python-dotenv
+
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+groq
+langgraph
